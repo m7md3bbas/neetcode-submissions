@@ -97,6 +97,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0001-two-sum) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0189-rotate-array) |
 | [1207-unique-number-of-occurrences](https://github.com/m7md3bbas/neetcode-submissions/tree/master/1207-unique-number-of-occurrences) |
 | [1480-running-sum-of-1d-array](https://github.com/m7md3bbas/neetcode-submissions/tree/master/1480-running-sum-of-1d-array) |
@@ -179,4 +180,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [1652-defuse-the-bomb](https://github.com/m7md3bbas/neetcode-submissions/tree/master/1652-defuse-the-bomb) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
