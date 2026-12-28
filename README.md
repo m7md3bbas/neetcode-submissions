@@ -80,6 +80,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0013-roman-to-integer](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0189-rotate-array) |
 | [0412-fizz-buzz](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0412-fizz-buzz) |
+| [0843-guess-the-word](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0843-guess-the-word) |
 ## String
 |  |
 | ------- |
@@ -89,6 +90,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0344-reverse-string](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0344-reverse-string) |
 | [0412-fizz-buzz](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0771-jewels-and-stones) |
+| [0843-guess-the-word](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0843-guess-the-word) |
 ## Simulation
 |  |
 | ------- |
@@ -99,6 +101,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0001-two-sum](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0001-two-sum) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0189-rotate-array](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0189-rotate-array) |
+| [0843-guess-the-word](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0843-guess-the-word) |
 | [1207-unique-number-of-occurrences](https://github.com/m7md3bbas/neetcode-submissions/tree/master/1207-unique-number-of-occurrences) |
 | [1480-running-sum-of-1d-array](https://github.com/m7md3bbas/neetcode-submissions/tree/master/1480-running-sum-of-1d-array) |
 | [1652-defuse-the-bomb](https://github.com/m7md3bbas/neetcode-submissions/tree/master/1652-defuse-the-bomb) |
@@ -184,4 +187,16 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Minimax
+|  |
+| ------- |
+| [0843-guess-the-word](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0843-guess-the-word) |
+## Interactive
+|  |
+| ------- |
+| [0843-guess-the-word](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0843-guess-the-word) |
+## Game Theory
+|  |
+| ------- |
+| [0843-guess-the-word](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0843-guess-the-word) |
 <!---LeetCode Topics End-->
