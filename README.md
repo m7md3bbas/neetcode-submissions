@@ -89,6 +89,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0242-valid-anagram](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0242-valid-anagram) |
 | [0332-reconstruct-itinerary](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0332-reconstruct-itinerary) |
 | [0344-reverse-string](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0344-reverse-string) |
+| [0387-first-unique-character-in-a-string](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0412-fizz-buzz) |
 | [0771-jewels-and-stones](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0771-jewels-and-stones) |
 | [0843-guess-the-word](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0843-guess-the-word) |
@@ -114,6 +115,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | [0001-two-sum](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0013-roman-to-integer) |
 | [0242-valid-anagram](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 | [0771-jewels-and-stones](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0771-jewels-and-stones) |
 | [1207-unique-number-of-occurrences](https://github.com/m7md3bbas/neetcode-submissions/tree/master/1207-unique-number-of-occurrences) |
 ## Greedy
@@ -155,6 +157,7 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0232-implement-queue-using-stacks) |
+| [0387-first-unique-character-in-a-string](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 ## Tree
 |  |
 | ------- |
@@ -223,4 +226,8 @@ Manage your sync preferences at [neetcode.io/profile/github](https://neetcode.io
 |  |
 | ------- |
 | [0332-reconstruct-itinerary](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0332-reconstruct-itinerary) |
+## Counting
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/m7md3bbas/neetcode-submissions/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
